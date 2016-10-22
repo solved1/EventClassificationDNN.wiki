@@ -41,9 +41,11 @@ Keras is actually very simple to use and there are plenty of nice tutorials and 
 4. Sklearn
 
 	`pip install sklearn`
-5. SKflow
 
 7. TensorFlow.
+
+	`pip install tensorflow`
+
 
 
 
