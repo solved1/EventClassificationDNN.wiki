@@ -6,9 +6,7 @@ You will need to install:
 	`python -i MyFile.py`
 
 2. Numpy
-	We will be manipulating data, which are primarily numbers that we store in tensors (n-dimensional arrays). Numpy provides a tensor interface/representation that is commonly used. If you are unfamiliar with numpy, this quick start will get you going:
-
-	[Quickstart](http://docs.scipy.org/doc/numpy/user/quickstart.html)
+	We will be manipulating data, which are primarily numbers that we store in tensors (n-dimensional arrays). Numpy provides a tensor interface/representation that is commonly used. If you are unfamiliar with numpy, this quick start will get you going: [Quickstart](http://docs.scipy.org/doc/numpy/user/quickstart.html)
 	
 3. HDF5
 	We will store our numpy tensors in HDF5 format. HDF5’s python API is very powerful and simple to use. [Here is a quick start](http://docs.h5py.org/en/latest/quick.html)
