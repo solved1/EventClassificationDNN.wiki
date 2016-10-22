@@ -1,6 +1,6 @@
 
 
-##Let's checkout DLKit and EventClassificationDNN, the example DL job we will be running.##
+##DLKit and EventClassificationDNN##
 
 	afarbin@supercomputer:~/Tutorial$ git clone https://bitbucket.org/anomalousai/DLKit
 	Cloning into 'DLKit'...
@@ -12,13 +12,14 @@
 	afarbin@supercomputer:~/Tutorial$ cd DLKit/
 	afarbin@supercomputer:~/Tutorial/DLKit$ ls
 	DLAnalysis  DLModels  DLTools  __init__.py  setup.sh
-	afarbin@supercomputer:~/Tutorial/DLKit$ **git clone https://github.com/UTA-HEP-Computing/EventClassificationDNN**
+
+
+	afarbin@supercomputer:~/Tutorial/DLKit$ git clone https://github.com/UTA-HEP-Computing/EventClassificationDNN
 	Cloning into 'EventClassificationDNN'...
 	remote: Counting objects: 32, done.
 	remote: Total 32 (delta 0), reused 0 (delta 0), pack-reused 32
 	Unpacking objects: 100% (32/32), done.
 	Checking connectivity... done.
-
 
 
 ##Now let’s try running the example:##
