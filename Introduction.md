@@ -1,5 +1,3 @@
-## Introduction##
-
 Event Classification is probably the easiest and most common use of multivariate techniques in High Energy Physics. In this tutorial, we will train Deep Neural Networks (DNNs) to discriminate between different types of events based on various input variables. We will first run an existing example problem on a prepared dataset, separating between different bbll+MET topologies. We will then show you how to adapt the tutorial to any signal or background sample you have in ROOT format.
 
 
