@@ -1,0 +1,6 @@
+## Introduction##
+
+Event Classification is probably the easiest and most common use of multivariate techniques in High Energy Physics. In this tutorial, we will train Deep Neural Networks (DNNs) to discriminate between different types of events based on various input variables. We will first run an existing example problem on a prepared dataset, separating between different bbll+MET topologies. We will then show you how to adapt the tutorial to any signal or background sample you have in ROOT format.
+
+
+The tutorial will allow you to compare different choices of variables, which you can use to demonstrate a common observation of DNNs to HEP event classification: DNNs training on 4-vectors can perform better than DNNs trained on commonly used observables (masses, angles, etc), suggesting that there is discriminating information that is not encapsulated in the common variables. The tutorial also provides you a means of performing hyper-parameter scans, which entails training DNNs with different architectures to find an optimal configuration for your problem.  Finally, the DNN in this tutorial is setup as a [parameterized classifier](https://arxiv.org/pdf/1601.07913.pdf), which, in cases where signal parameters are not known (e.g. the masses of the particles), allows you to train an optimal network for any signal point in parameter space.
