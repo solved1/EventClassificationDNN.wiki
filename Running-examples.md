@@ -37,7 +37,7 @@
 
 **EventClassificationDNN/Experiment.py**: This is the “experiment” that drives everything. 
 
-	(keras) afarbin@supercomputer:~/Tutorial/DLKit$ ***python -m EventClassificationDNN.Experiment --help**
+	(keras) afarbin@supercomputer:~/Tutorial/DLKit$ python -m EventClassificationDNN.Experiment --help
 	usage: Experiment.py [-h] [-C CONFIG] [-I INPUTDATA] [-L LOADMODEL]
                      [--gpu GPUID] [--cpu] [--NoTrain] [-s HYPERPARAMSET]
                      [-v VARSET] [--NoResults]
@@ -58,13 +58,21 @@
 ##Let’s go through the stages of the experiment##
 
 1.Parse the arguments.
+
 2.Parse the Configuration.
+
 3.Load the data.
-4.Select data samples/classes
+
+4.Select data samples/classes.
+
 5.Select input variables.
+
 6.Normalize the data.
-7.Load or Build the Model.
+
+7.Load or build the model.
+
 8.Train.
+
 9.Assess the performance.
 
 ##Description of the files##
