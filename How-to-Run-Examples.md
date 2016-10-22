@@ -2,6 +2,8 @@
 
 ##DLKit and EventClassificationDNN##
 
+DLKit is a lightweight set of classes and scripts that helps in doing large scale Keras studies, for example for a hyper-parameter scan, which is a very common task. The EventClassificationDNN package implements the tutorial DNN in DLKit.
+
 	afarbin@supercomputer:~/Tutorial$ git clone https://bitbucket.org/anomalousai/DLKit
 	
 	Cloning into 'DLKit'...
@@ -27,7 +29,7 @@
 
 ##Running an example##
 
-	keras) afarbin@supercomputer:~/Tutorial/DLKit$ python -m EventClassificationDNN.Experiment
+	(keras) afarbin@supercomputer:~/Tutorial/DLKit$ python -m EventClassificationDNN.Experiment
 	
 	Using VarSet:  0
 	Using GPU 
@@ -36,6 +38,10 @@
 	Model Filename:  EventClassificationDNN_128_2_categorical_crossentropy
 	Using Theano backend.
 	Using gpu device 0: GeForce GTX TITAN X (CNMeM is disabled, cuDNN 5105)
+
+The training will take a while, but you can reduce the time (but get worse results) by reducing the number of epochs and/or events used in training by editing  **EventClassificationDNN/ScanConfig.py**.
+
+Once the training is done, you'll find a new directory in !TrainedModels which will contain the various files need to reconstitute the model. It also contains **ROC.pdf** which shows the ROC curve for the classification task on the test sample. Finally, this package outputs csv file containing the training events and the results of the trained classifier on each event. This csv file is formatted to be read directly into a Root TTree.
 
 ##Walkthrough##
 
