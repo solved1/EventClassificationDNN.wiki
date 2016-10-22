@@ -2,12 +2,7 @@
 
 ##Let's checkout DLKit and EventClassificationDNN, the example DL job we will be running.##
 
-You can browse the code at:
-
-https://bitbucket.org/anomalousai/dlkit/src
-https://github.com/UTA-HEP-Computing/EventClassificationDNN
-
-```afarbin@supercomputer:~/Tutorial$ ***git clone https://bitbucket.org/anomalousai/DLKit***
+```afarbin@supercomputer:~/Tutorial$ git clone https://bitbucket.org/anomalousai/DLKit
 Cloning into 'DLKit'...
 remote: Counting objects: 32, done.
 remote: Compressing objects: 100% (29/29), done.
