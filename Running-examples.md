@@ -3,6 +3,7 @@
 ##DLKit and EventClassificationDNN##
 
 	afarbin@supercomputer:~/Tutorial$ git clone https://bitbucket.org/anomalousai/DLKit
+	
 	Cloning into 'DLKit'...
 	remote: Counting objects: 32, done.
 	remote: Compressing objects: 100% (29/29), done.
@@ -15,6 +16,8 @@
 
 
 	afarbin@supercomputer:~/Tutorial/DLKit$ git clone https://github.com/UTA-HEP-Computing/EventClassificationDNN
+	
+	
 	Cloning into 'EventClassificationDNN'...
 	remote: Counting objects: 32, done.
 	remote: Total 32 (delta 0), reused 0 (delta 0), pack-reused 32
@@ -24,7 +27,8 @@
 
 ##Now let’s try running the example:##
 
-	keras) afarbin@supercomputer:~/Tutorial/DLKit$ **python -m EventClassificationDNN.Experiment**
+	keras) afarbin@supercomputer:~/Tutorial/DLKit$ python -m EventClassificationDNN.Experiment
+	
 	Using VarSet:  0
 	Using GPU 
 	HyperParameter Scan:  1 possible combinations.
@@ -38,6 +42,7 @@
 **EventClassificationDNN/Experiment.py**: This is the “experiment” that drives everything. 
 
 	(keras) afarbin@supercomputer:~/Tutorial/DLKit$ python -m EventClassificationDNN.Experiment --help
+	
 	usage: Experiment.py [-h] [-C CONFIG] [-I INPUTDATA] [-L LOADMODEL]
                      [--gpu GPUID] [--cpu] [--NoTrain] [-s HYPERPARAMSET]
                      [-v VARSET] [--NoResults]
@@ -74,6 +79,7 @@
 8. Train.
 
 9. Assess the performance.
+
 
 ##Description of the files##
 
