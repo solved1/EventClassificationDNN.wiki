@@ -2,10 +2,12 @@ You will need to install:
 
 1. Python
 	Python is an interpreted programming language is widely used because almost every software package has an python API, so you can take various packages and integrate them easily to do something new. And that’s exactly what we are doing here.
+
 	`python -i MyFile.py`
 
 2. Numpy
 	We will be manipulating data, which are primarily numbers that we store in tensors (n-dimensional arrays). Numpy provides a tensor interface/representation that is commonly used. If you are unfamiliar with numpy, this quick start will get you going:
+
 	[Quickstart](http://docs.scipy.org/doc/numpy/user/quickstart.html)
 	
 3. HDF5
@@ -14,6 +16,7 @@ You will need to install:
 
 4. Theano
 4. Keras
+
 Let’s make a local install of Keras in your tutorial directory (do this only once):
 
 `source /setups/setup_virtualenv.sh`
