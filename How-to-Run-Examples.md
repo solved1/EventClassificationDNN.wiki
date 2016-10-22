@@ -90,6 +90,7 @@ Once the training is done, you'll find a new directory in **TrainedModels** whic
 
 9. Assess the performance.
 
+Using the various command line switches, you can turn on and off different steps, allowing you to perform different types of tasks. For example, if you have already trained a model but wish to remake the plots, you can use the -L switch to load the model, and --NoTrain skip the training. And if you want to train longer, you just have to load a already train modeled.
 
 ##Description of the files##
 
