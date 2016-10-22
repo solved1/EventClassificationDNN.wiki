@@ -24,36 +24,36 @@
 
 ##Now let’s try running the example:##
 
-```(keras) afarbin@supercomputer:~/Tutorial/DLKit$ **python -m EventClassificationDNN.Experiment**
-Using VarSet:  0
-Using GPU 
-HyperParameter Scan:  1 possible combinations.
-Picked combination:  0
-Model Filename:  EventClassificationDNN_128_2_categorical_crossentropy
-Using Theano backend.
-Using gpu device 0: GeForce GTX TITAN X (CNMeM is disabled, cuDNN 5105)
-```
+	keras) afarbin@supercomputer:~/Tutorial/DLKit$ **python -m EventClassificationDNN.Experiment**
+	Using VarSet:  0
+	Using GPU 
+	HyperParameter Scan:  1 possible combinations.
+	Picked combination:  0
+	Model Filename:  EventClassificationDNN_128_2_categorical_crossentropy
+	Using Theano backend.
+	Using gpu device 0: GeForce GTX TITAN X (CNMeM is disabled, cuDNN 5105)
+
 ##Walk through##
 
 **EventClassificationDNN/Experiment.py**: This is the “experiment” that drives everything. 
-```
-(keras) afarbin@supercomputer:~/Tutorial/DLKit$ ***python -m EventClassificationDNN.Experiment --help**
-usage: Experiment.py [-h] [-C CONFIG] [-I INPUTDATA] [-L LOADMODEL]
+
+	(keras) afarbin@supercomputer:~/Tutorial/DLKit$ ***python -m EventClassificationDNN.Experiment --help**
+	usage: Experiment.py [-h] [-C CONFIG] [-I INPUTDATA] [-L LOADMODEL]
                      [--gpu GPUID] [--cpu] [--NoTrain] [-s HYPERPARAMSET]
                      [-v VARSET] [--NoResults]
 
-optional arguments:
-  -h, --help            show this help message and exit
-  -C CONFIG, --config CONFIG
-  -I INPUTDATA, --inputdata INPUTDATA
-  -L LOADMODEL, --LoadModel LOADMODEL
-  --gpu GPUID
-  --cpu
-  --NoTrain
-  -s HYPERPARAMSET, --hyperparamset HYPERPARAMSET
-  -v VARSET, --varset VARSET
-  --NoResults
-```
+
+	optional arguments:
+		 -h, --help            show this help message and exit
+ 		 -C CONFIG, --config CONFIG
+ 		 -I INPUTDATA, --inputdata INPUTDATA
+ 		 -L LOADMODEL, --LoadModel LOADMODEL
+ 		 --gpu GPUID
+ 		 --cpu
+ 		 --NoTrain
+  		-s HYPERPARAMSET, --hyperparamset HYPERPARAMSET
+ 		 -v VARSET, --varset VARSET
+		--NoResults
 
 ##Let’s go through the stages of the experiment##
 
