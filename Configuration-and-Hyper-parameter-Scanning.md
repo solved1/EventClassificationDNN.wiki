@@ -38,7 +38,7 @@ will generate 3 * 4 * 2 = 24 different configurations, which we can enumerate th
 simply run the =ScanConfig.py= file. Edit the corresponding part of your **ScanConfig.py** to look
 like above, and do:
 
-``` python -im EventClassificationDNN.ScanConfig ```
+`python -im EventClassificationDNN.ScanConfig `
 
 It should tell you the number possible configurations and select one at random. We will select
 specific ones using the **-s** flag when running the experiment.
