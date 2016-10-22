@@ -1,9 +1,13 @@
 
 **VirtualBox** - This is used to emulate a Linux OS on your Windows machine so you can practice. If you want to go through the effort of learning how to “dual boot” it’ll teach you a lot but it is not required. 
 https://www.virtualbox.org/wiki/Downloads
+
 http://askubuntu.com/questions/666631/how-can-i-dual-boot-windows-10-and-ubuntu-on-a-uefi-hp-notebook
+
 **Ubuntu** - This is a standard distribution (read as: “flavor”) of Linux that is user friendly and will help you get started understanding the core fundamentals of Linux. 
+
 http://www.ubuntu.com/
+
 **Bash** - This is the programming language that is most commonly used to interact with a Linux computer in a non-graphical manner (aka a shell). 
 https://www.codecademy.com/en/courses/learn-the-command-line/lessons/environment/exercises/bash-profile 
 http://linuxcommand.org/learning_the_shell.php
