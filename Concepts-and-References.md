@@ -1,6 +1,6 @@
 
-**VirtualBox** - This is used to emulate a Linux OS on your Windows machine so you can practice. If you want to go through the effort of learning how to “dual boot” it’ll teach you a lot but it is not required. 
-https://www.virtualbox.org/wiki/Downloads
+[**VirtualBox**](https://www.virtualbox.org/wiki/Downloads) - This is used to emulate a Linux OS on your Windows machine so you can practice. If you want to go through the effort of learning how to “dual boot” it’ll teach you a lot but it is not required. 
+
 
 http://askubuntu.com/questions/666631/how-can-i-dual-boot-windows-10-and-ubuntu-on-a-uefi-hp-notebook
 
