@@ -39,11 +39,10 @@ DLKit is a lightweight set of classes and scripts that helps in doing large scal
 	Using Theano backend.
 	Using gpu device 0: GeForce GTX TITAN X (CNMeM is disabled, cuDNN 5105)
 
-The training will take a while, but you can reduce the time (but get worse results) by reducing the number of epochs and/or events used in training by editing  **EventClassificationDNN/ScanConfig.py**.
-
-Once the training is done, you'll find a new directory in !TrainedModels which will contain the various files need to reconstitute the model. It also contains **ROC.pdf** which shows the ROC curve for the classification task on the test sample. Finally, this package outputs csv file containing the training events and the results of the trained classifier on each event. This csv file is formatted to be read directly into a Root TTree.
 
 ##Walkthrough##
+
+Let's walk through the !EventClassificationDNN package to get a sense of what it does. We start by looking at the command line options to get an idea of how to run the package:
 
 **EventClassificationDNN/Experiment.py**: This is the “experiment” that drives everything. 
 
@@ -66,17 +65,22 @@ Once the training is done, you'll find a new directory in !TrainedModels which w
  		 -v VARSET, --varset VARSET
 		--NoResults
 
+The training will take a while, but you can reduce the time (but get worse results) by reducing the number of epochs and/or events used in training by editing  **EventClassificationDNN/ScanConfig.py**.
+
+Once the training is done, you'll find a new directory in **TrainedModels** which will contain the various files need to reconstitute the model. It also contains **ROC.pdf** which shows the ROC curve for the classification task on the test sample. Finally, this package outputs csv file containing the training events and the results of the trained classifier on each event. This csv file is formatted to be read directly into a Root TTree.
+
+
 ##Stages of the experiment##
 
 1. Parse the arguments.
 
 2. Parse the Configuration.
 
-3. Load the data.
+	3. Load the data.
 
-4. Select data samples/classes.
+	4. Select data samples/classes.
 
-5. Select input variables.
+	5. Select input variables.
 
 6. Normalize the data.
 
