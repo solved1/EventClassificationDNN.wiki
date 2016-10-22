@@ -69,6 +69,7 @@ The training will take a while, but you can reduce the time (but get worse resul
 
 Once the training is done, you'll find a new directory in **TrainedModels** which will contain the various files need to reconstitute the model. It also contains **ROC.pdf** which shows the ROC curve for the classification task on the test sample. Finally, this package outputs csv file containing the training events and the results of the trained classifier on each event. This csv file is formatted to be read directly into a Root TTree.
 
+Using the various command line switches, you can turn on and off different steps, allowing you to perform different types of tasks. For example, if you have already trained a model but wish to remake the plots, you can use the -L switch to load the model, and --NoTrain skip the training. And if you want to train longer, you just have to load a already train modeled.
 
 ##Stages of the experiment##
 
@@ -90,4 +91,4 @@ Once the training is done, you'll find a new directory in **TrainedModels** whic
 
 9. Assess the performance.
 
-Using the various command line switches, you can turn on and off different steps, allowing you to perform different types of tasks. For example, if you have already trained a model but wish to remake the plots, you can use the -L switch to load the model, and --NoTrain skip the training. And if you want to train longer, you just have to load a already train modeled.
+
