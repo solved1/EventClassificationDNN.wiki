@@ -91,18 +91,3 @@ Once the training is done, you'll find a new directory in **TrainedModels** whic
 9. Assess the performance.
 
 Using the various command line switches, you can turn on and off different steps, allowing you to perform different types of tasks. For example, if you have already trained a model but wish to remake the plots, you can use the -L switch to load the model, and --NoTrain skip the training. And if you want to train longer, you just have to load a already train modeled.
-
-##Description of the files##
-
-**EventClassificationDNN/Arguments.py** This is the file where all of the above arguments are defined and parsed. You can add your own options here if need be.
-
-**EventClassificationDNN/ScanConfig.py**: This is the configuration file. The model and experiment parameters are set here. It contains the list of input files and it controls what variables are used in the Neural Network. This example is setup to allow scanning.
-
-**EventClassificationDNN/Classification.py**: This contains the keras model, wrapped in a DLKit ModelWrapper class.
-
-**EventClassificationDNN/Analysis.py**: This contains the analysis that is performed at the end to see how well we did.
-
-**EventClassificationDNN/CSVWriter.py**: This dumps the results in a format readable to ROOT.
-
-**EventClassificationDNN/MultiClassTools.py**: This is the tool that reads the h5 files and creates the training and testing datasets.
-
