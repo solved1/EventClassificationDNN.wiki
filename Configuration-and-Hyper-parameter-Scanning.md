@@ -29,9 +29,10 @@ network we would like to try. Instead, **ScanConfig.py** uses a second dictionar
 parameters that you would like to scan, and the **DLTools.Permutator** class to generate all possible
 resulting configurations. For example the following lines:
 
-```   Params={ "Width":[128,256,512], "Depth":[2,3,4,5], "loss":["'mean_squared_error'",
-   '"categorical_crossentropy"'],
-         }
+```
+	Params={ "Width":[128,256,512], "Depth":[2,3,4,5], "loss":["'mean_squared_error'",
+   	'"categorical_crossentropy"'],
+    }
 ```
 
 will generate 3 * 4 * 2 = 24 different configurations, which we can enumerate through. To check, we can
