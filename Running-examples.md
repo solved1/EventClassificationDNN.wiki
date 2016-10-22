@@ -25,7 +25,7 @@
 	Checking connectivity... done.
 
 
-##Now let’s try running the example:##
+##Running an example##
 
 	keras) afarbin@supercomputer:~/Tutorial/DLKit$ python -m EventClassificationDNN.Experiment
 	
@@ -37,7 +37,7 @@
 	Using Theano backend.
 	Using gpu device 0: GeForce GTX TITAN X (CNMeM is disabled, cuDNN 5105)
 
-##Walk through##
+##Walkthrough##
 
 **EventClassificationDNN/Experiment.py**: This is the “experiment” that drives everything. 
 
@@ -60,7 +60,7 @@
  		 -v VARSET, --varset VARSET
 		--NoResults
 
-##Let’s go through the stages of the experiment##
+##Stages of the experiment##
 
 1. Parse the arguments.
 
