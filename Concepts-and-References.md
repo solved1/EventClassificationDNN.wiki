@@ -29,7 +29,7 @@ http://playground.tensorflow.org/
 
 [**NumPy**](http://www.numpy.org/) - This is a matrix manipulation library, not critical to know but helpful nonetheless.
 
-[**DLKit**](https://bitbucket.org/anomalousai/dlkit} - This is our learning framework build on Keras.
+[**DLKit**](https://bitbucket.org/anomalousai/dlkit) - This is our learning framework build on Keras.
 
 [**GitHub**](https://github.com/) - This is where you should store code, right here!
 
