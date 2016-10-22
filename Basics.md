@@ -23,7 +23,7 @@ Let’s make a local install of Keras in your tutorial directory (do this only o
 
 `pip install keras`
 
-*Note* if keras throws an error about not finding tensor flow, the ‘backend’ key in `~/.keras/keras.json` must be set to ‘theano’
+**Note** if keras throws an error about not finding tensor flow, the ‘backend’ key in `~/.keras/keras.json` must be set to ‘theano’
 
 Every time you want to work with keras, you need to setup your virtual environment for keras with setups for cuda 8.0 CUDA (NVidia’s GPU programming language) and root (HEP analysis suite).
 
